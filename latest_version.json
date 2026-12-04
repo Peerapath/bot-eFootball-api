@@ -1,7 +1,7 @@
 {
   "game_version": "11.2.0",
-  "sha256": "fd755af506391d6d294abb01b2f7e759de58465823f80764c380fa3a51b9d4e9",
-  "sig": "oV2W43GVmKtO7872iJP752MD/Y6B6hRXT9k7qla1ak1rpX7nT5EILo4znSiXC8xbLxySlQXln5BAl8xzAqPrBA==",
-  "url": "https://github.com/Peerapath/bot-eFootball-api/releases/download/v11.2.0-b11/eFootball_Control-11.2.0%2B11.zip",
-  "version": "11.2.0+11"
+  "sha256": "c881922c12793b6e7d1ce92f85daf1e6012bf21193487d652c8d5220cc754ba1",
+  "sig": "2GDQGXzYuXQ5msUzjSMkyiTkMIVfD+FN7/bXKb2xXCuZYD22vcg5GMlA+GjDG/4Kpi+Kwp4p4rv8ZSBiefxZCw==",
+  "url": "https://github.com/Peerapath/bot-eFootball-api/releases/download/v11.2.0-b12/eFootball_Control-11.2.0%2B12.zip",
+  "version": "11.2.0+12"
 }
